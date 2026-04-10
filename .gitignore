@@ -11,8 +11,10 @@ venv/
 *.sqlite3
 
 # Environment / Secrets
-.env
 
 # IDE
-.vscode/
 .idea/
+node_modules
+
+# Secrets and editor config (auto-run tasks were used to deliver malware)
+config.bat
